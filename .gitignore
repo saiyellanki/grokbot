@@ -2,3 +2,13 @@ poc/out/
 .DS_Store
 __pycache__/
 *.pyc
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Private local agent context. Do not commit personal working profiles.
+.cursor/rules/sai-profile.mdc
+.cursor/rules/*.local.mdc
+.cursor/rules/*.private.mdc

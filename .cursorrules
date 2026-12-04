@@ -1,16 +1,16 @@
 # Scratchpad
 
 ## Current task
-PoC the ACBN framework end-to-end with synthetic tenant data and grok-operable bots.
+Remove non-public personal working context from this public repository.
 
-[X] Fixtures for Ridgeline Demo Bank (SYNTHETIC)
-[X] Python orchestrator: discovery, 6 bots, vault hash-chain, HITL, 3LoD sample
-[X] Grok playbooks
-[X] Run E2E and surface measured KPIs (not invented)
+[X] Remove `.cursor/rules/sai-profile.mdc` from the tree
+[X] Ignore local private profile files and `.env` files
+[X] Scrub scratchpad lines that cited a private journal or employment
+[X] Add SECURITY.md (GitHub private vulnerability reporting)
+[X] Leave git history intact and list the commits that still contain the content
 
 ## Lessons
-- Named Career Journal is source of truth for Sai's public-vs-confidential wording.
-- For this *generic* framework spec, FFIEC/CRI/FINRA/FDIC are requested regulatory baselines, not claims about his employer.
+- This repository is public. Do not commit personal working profiles, private file paths, employer identifiers, phone numbers, street addresses, or secrets.
 - KPI section must use formulas and labeled planning bands, not fabricated "hours saved" results.
 - PoC metrics must be computed from fixture runs and labeled SYNTHETIC.
 - Canvas Pill cannot take React `key` in this SDK — unroll or wrap in span.
